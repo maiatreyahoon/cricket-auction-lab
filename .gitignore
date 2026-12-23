@@ -1,0 +1,19 @@
+# Ignore new files by default. Add only reviewed project source.
+*
+!*/
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/demo.py
+!/calibrated/study.py
+!/active/auction.py
+!/active/verify.py
+!/active/replay/replay.py
+!/active/monitor/track.py
+!/active/monitor/test_*.py
+!/active/monitor/prepare.py
+!/championship/*.py
+!/championship/*.c
+!/championship/qualification/qualification.py
+.venv/
+__pycache__/
